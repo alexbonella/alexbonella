@@ -1,16 +1,43 @@
 
-# Hey, I'm Alex 
-#### Senior Data Engineer 🚀 |AI-First Mindset| Technical Writer (50K+ Views) ✍️ | Udemy Instructor 🎓 | AWS Community Builder 🌐 | Empowering New Technologies 💪🏻 | Freelancer 💼
+# Hey, I'm Alex 👋
+#### Senior Data Engineer 🚀 → AI Engineer in training 🤖 | AI-First Mindset | Technical Writer (50K+ Views) ✍️ | Udemy Instructor 🎓 | AWS Community Builder 🌐 | Entrepreneur 💼
 
-I’m a Senior Data Engineer with 6+ years of experience, but more than that, I’m a curious builder obsessed with how AI can reshape the way we create, automate, and think. I’ve had the opportunity to win world-class hackathons, building AI-driven solutions from idea to prototype under pressure. Those experiences confirmed something about me: I don’t just enjoy working with technology, I enjoy exploring what’s next. I’m deeply self-taught and constantly experimenting, learning, and building in public.
+I'm a Senior Data Engineer with 6+ years of experience, and I'm now transitioning into **AI Engineering**. I've won world-class hackathons building AI-driven solutions from idea to prototype, and I'm deeply self-taught: I learn by building in public.
+
+My goal is to **launch my own AI startup**.
+
+### 🎯 Current Focus
+
+* **Now:** AI Engineering: agentic systems, Amazon Bedrock, Strands Agents, MCP, evaluation and observability
+* **Core:** Data Engineering on AWS and GCP: pipelines, orchestration, streaming, lakehouses
+* **Next:** Building my own AI product
+
+### 🛠️ Skills
+
+![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white)
+![AWS](https://img.shields.io/badge/-AWS-232F3E?logo=amazonaws&logoColor=white)
+![Amazon Bedrock](https://img.shields.io/badge/-Amazon%20Bedrock-232F3E?logo=amazonaws&logoColor=white)
+![GCP](https://img.shields.io/badge/-GCP-4285F4?logo=googlecloud&logoColor=white)
+![Airflow](https://img.shields.io/badge/-Airflow-017CEE?logo=apacheairflow&logoColor=white)
+![Spark](https://img.shields.io/badge/-Spark-E25A1C?logo=apachespark&logoColor=white)
+![Kafka](https://img.shields.io/badge/-Kafka-231F20?logo=apachekafka&logoColor=white)
+![Snowflake](https://img.shields.io/badge/-Snowflake-29B5E8?logo=snowflake&logoColor=white)
+![Docker](https://img.shields.io/badge/-Docker-2496ED?logo=docker&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/-TensorFlow-FF6F00?logo=tensorflow&logoColor=white)
 
 ### Github Journey Highlights
 [![GitHub Streak](https://streak-stats.demolab.com/?user=alexbonella&mode=weekly&theme=highcontrast&border_radius=7&hide_border=true&exclude_days=Sun%2CSat&card_width=467)](#)
 
+### ✍️ Latest AI Articles ([AWS Builder Center](https://builder.aws.com/community/@datexland))
+
+* [Agents as Tools: Your Supervisor's Tool List Is Its Team](https://builder.aws.com/content/3O7RUA1H3LWkoxKqdiMQDR0OqPG/agents-as-tools-your-supervisors-tool-list-is-its-team): Dec 2026
+* [I Broke My NBA AI Agent. Then I Tried to Prove It Could Recover](https://builder.aws.com/content/3Ke9hP38frkDh09ldTTdG8Z3mpZ/i-broke-my-nba-ai-agent-then-i-tried-to-prove-it-could-recover): Oct 2026
+* [I Built an NBA AI Agent. Then I Tried to Break It](https://builder.aws.com/content/3KblerFGwtxylcHVQdq16QV4bL2/i-built-an-nba-ai-agent-then-i-tried-to-break-it): Oct 2026
+* [Building a YouTube Analytics Agent with Amazon Bedrock and MCP](https://builder.aws.com/content/3AIULtGEEal9npdYCkpkWSmEXe9/building-a-youtube-analytics-agent-with-amazon-bedrock-and-mcp): Mar 2026
+
 ### Freelance Services 
 
 [![Top Mate](https://img.shields.io/badge/Top-Mate-orange)](https://topmate.io/datexland) 
-[![Upwork Profile](https://img.shields.io/badge/Upwork-Profile-green)](https://www.upwork.com/freelancers/~01fee6dbf62e3990c0) 
 
 I offer freelance services to assist businesses in unlocking the potential of their data 
 
@@ -21,44 +48,56 @@ I offer freelance services to assist businesses in unlocking the potential of th
 * Implement ETL orchestration tools to ensure efficient and streamlined data management.
 * Enhance data quality and governance to maintain data integrity and reliability.
 
+### 🇨🇴 PivoteaTech
+
+I help people pivot into Tech. Free tools in Spanish, built for the LATAM market:
+
+* Tech salary calculator for 2026 (Colombia and remote USD roles)
+* Free career diagnostic
+* Ebook: *El Pivote Maestro*
+
+[![PivoteaTech](https://img.shields.io/badge/PivoteaTech-pivoteatech.com-green)](https://pivoteatech.com)
+
 # Hands on Projects:
 
 * [Real-Time Analysis of a Simulated E-commerce Data Stream](https://www.educative.io/projects/real-time-analysis-of-a-simulated-e-commerce-data-stream) [![Educative Platform](https://img.shields.io/badge/Educative-Platform-blue)](https://www.educative.io/profile/view/5214055984529408)
 
 # Honors & awards
 
-* [Winner Honarable mentions - AWS Lambda Hackathon ](https://devpost.com/software/smart-clip-ai)
+* 🗽 [Featured in Times Square, NYC, as one of the top mentors and consultants of the year (Topmate)](https://www.linkedin.com/posts/alexanderbolano_timessquare-topmate-mentorship-activity-7247581090595373057-wCQx/)
+* [Winner Honorable Mention - AWS Lambda Hackathon](https://devpost.com/software/smart-clip-ai)
 * [1st Place - Mage Battlegrounds 24-hour virtual hackathon](https://github.com/alexbonella/Mage_Battlegrounds_Documentation)
 
+# Connect with me:
 
-# Connect with me: 
+[![Portfolio](https://img.shields.io/badge/-Portfolio-datexland.com-blue)](https://datexland.com/)
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-3b5998)](https://www.linkedin.com/in/alexanderbolano)
+[![X](https://img.shields.io/badge/-X-000000)](https://x.com/datexland)
+[![AWS Builder Center](https://img.shields.io/badge/-AWS%20Builder%20Center-orange)](https://builder.aws.com/community/@datexland)
+[![Kaggle](https://img.shields.io/badge/-Kaggle-blue)](https://www.kaggle.com/alexbonella)
+[![Stackoverflow](https://img.shields.io/badge/-Stackoverflow-ff7c55)](https://stackoverflow.com/users/10906576/alexbonella)
 
- [![LinkedIn](https://img.shields.io/badge/-LinkedIn-3b5998)](https://www.linkedin.com/in/alexanderbolano)
- [![Kaggle](https://img.shields.io/badge/-Kaggle-blue)](https://www.kaggle.com/alexbonella)
- [![Stackoverflow](https://img.shields.io/badge/-Stackoverflow-ff7c55)](https://stackoverflow.com/users/10906576/alexbonella)
- [![Twitter](https://img.shields.io/badge/-@datexland-1DA1F2)](https://twitter.com/datexland)
-
-
-# Contributions : 
+# Contributions:
 
 * [![Udemy](https://img.shields.io/badge/Udemy-Course-purple)](https://bit.ly/41cZfHD)
 * [![Medium](https://img.shields.io/badge/Medium-Blog-black)](https://datexland.medium.com/)
 * [![AWS-Community Builder](https://img.shields.io/badge/AWS-Community%20Builder-orange)](https://aws.amazon.com/es/developer/community/community-builders/community-builders-directory/?cb-cards.sort-by=item.additionalFields.cbName&cb-cards.sort-order=asc&awsf.builder-category=cb-type%23data&awsf.location=location%23latam&awsf.year=year%232022)
 * [![Youtube-Talks](https://img.shields.io/badge/Youtube-Talks-red)](https://www.youtube.com/watch?v=8pECZZ6l8-4&t=3669s)
 
+# My favorite tools:
 
-# My favorite tools : 
-![piton (1)](https://user-images.githubusercontent.com/45697319/119986243-39700700-bf89-11eb-9553-4901245868b1.png)
-![docker](https://user-images.githubusercontent.com/45697319/119987060-37f30e80-bf8a-11eb-9f30-05a3d89307b0.png)
-![dashboard](https://user-images.githubusercontent.com/45697319/119987731-f6169800-bf8a-11eb-90d7-15128e0a5766.png)
-![database](https://user-images.githubusercontent.com/45697319/119987733-f6169800-bf8a-11eb-9e06-74db56c928bc.png)
-![snowflake-icon_22139](https://user-images.githubusercontent.com/45697319/119988928-3fb3b280-bf8c-11eb-96b0-8318b770555d.png)
-![tensorflow_logo_icon_168671](https://user-images.githubusercontent.com/45697319/119989254-97521e00-bf8c-11eb-8bf0-e8aa152f0d9a.png)
-![google_cloud_logo_icon_171058](https://user-images.githubusercontent.com/45697319/119989256-97eab480-bf8c-11eb-918b-e476b42a850e.png)
-![amazon_aws_logo_icon_168666 (1)](https://user-images.githubusercontent.com/45697319/119990218-b1d8c700-bf8d-11eb-975a-74ba6d098d9f.png)
-![apache_spark_logo_icon_170561 (1)](https://user-images.githubusercontent.com/45697319/119990347-d765d080-bf8d-11eb-9817-ae8141a64566.png)
-![apache_airflow_logo_icon_145494](https://user-images.githubusercontent.com/45697319/119988556-da5fc180-bf8b-11eb-9cea-ace928e1d021.png)
-![apache_nifi_logo_icon_167863 (1)](https://user-images.githubusercontent.com/45697319/119990454-f5cbcc00-bf8d-11eb-9e82-71afe9c647b7.png)
-![apache_kafka_vertical_logo_icon_169585](https://user-images.githubusercontent.com/45697319/119988561-daf85800-bf8b-11eb-9d34-013215e051e7.png)
+![Claude](https://img.shields.io/badge/-Claude-D97757?logo=anthropic&logoColor=white)
+![OpenAI](https://img.shields.io/badge/-OpenAI-412991?logo=openai&logoColor=white)
+![Gemini](https://img.shields.io/badge/-Gemini-8E75B2?logo=googlegemini&logoColor=white)
+![Grok Build](https://img.shields.io/badge/-Grok%20Build-000000?logo=x&logoColor=white)
 
-
+![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white)
+![Docker](https://img.shields.io/badge/-Docker-2496ED?logo=docker&logoColor=white)
+![Snowflake](https://img.shields.io/badge/-Snowflake-29B5E8?logo=snowflake&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/-TensorFlow-FF6F00?logo=tensorflow&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/-Google%20Cloud-4285F4?logo=googlecloud&logoColor=white)
+![AWS](https://img.shields.io/badge/-AWS-232F3E?logo=amazonaws&logoColor=white)
+![Apache Spark](https://img.shields.io/badge/-Apache%20Spark-E25A1C?logo=apachespark&logoColor=white)
+![Apache Airflow](https://img.shields.io/badge/-Apache%20Airflow-017CEE?logo=apacheairflow&logoColor=white)
+![Apache NiFi](https://img.shields.io/badge/-Apache%20NiFi-728E9B?logo=apachenifi&logoColor=white)
+![Apache Kafka](https://img.shields.io/badge/-Apache%20Kafka-231F20?logo=apachekafka&logoColor=white)
