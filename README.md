@@ -15,15 +15,18 @@ My goal is to **launch my own AI startup**.
 ### 🛠️ Skills
 
 ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white)
+![Snowflake](https://img.shields.io/badge/-Snowflake-29B5E8?logo=snowflake&logoColor=white)
+![Build Agents](https://img.shields.io/badge/-Build%20Agents-6C5CE7?logoColor=white)
+![Claude](https://img.shields.io/badge/-Claude-D97757?logo=anthropic&logoColor=white)
+![OpenAI](https://img.shields.io/badge/-OpenAI-412991?logo=openai&logoColor=white)
+![Grok Build](https://img.shields.io/badge/-Grok%20Build-000000?logo=x&logoColor=white)
 ![AWS](https://img.shields.io/badge/-AWS-232F3E?logo=amazonaws&logoColor=white)
 ![Amazon Bedrock](https://img.shields.io/badge/-Amazon%20Bedrock-232F3E?logo=amazonaws&logoColor=white)
 ![GCP](https://img.shields.io/badge/-GCP-4285F4?logo=googlecloud&logoColor=white)
 ![Airflow](https://img.shields.io/badge/-Airflow-017CEE?logo=apacheairflow&logoColor=white)
 ![Spark](https://img.shields.io/badge/-Spark-E25A1C?logo=apachespark&logoColor=white)
 ![Kafka](https://img.shields.io/badge/-Kafka-231F20?logo=apachekafka&logoColor=white)
-![Snowflake](https://img.shields.io/badge/-Snowflake-29B5E8?logo=snowflake&logoColor=white)
 ![Docker](https://img.shields.io/badge/-Docker-2496ED?logo=docker&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/-TensorFlow-FF6F00?logo=tensorflow&logoColor=white)
 
 ### Github Journey Highlights
 [![GitHub Streak](https://streak-stats.demolab.com/?user=alexbonella&mode=weekly&theme=highcontrast&border_radius=7&hide_border=true&exclude_days=Sun%2CSat&card_width=467)](#)
@@ -48,15 +51,17 @@ I offer freelance services to assist businesses in unlocking the potential of th
 * Implement ETL orchestration tools to ensure efficient and streamlined data management.
 * Enhance data quality and governance to maintain data integrity and reliability.
 
+🎓 **Currently completing AI Engineering training:** building LLM agents with Claude, OpenAI and MCP on AWS Bedrock, and turning these skills into my own AI startup.
+
 ### 🇨🇴 PivoteaTech
 
 I help people pivot into Tech. Free tools in Spanish, built for the LATAM market:
 
 * Tech salary calculator for 2026 (Colombia and remote USD roles)
-* Free career diagnostic
-* Ebook: *El Pivote Maestro*
+* [Free career diagnostic](https://www.pivoteatech.com/free-kit)
+* Ebook: [*El Pivote Maestro*](https://hotmart.com/es/marketplace/productos/el-pivote-maestro/L105575219O)
 
-[![PivoteaTech](https://img.shields.io/badge/PivoteaTech-pivoteatech.com-green)](https://pivoteatech.com)
+[![PivoteaTech Website](https://img.shields.io/badge/-PivoteaTech%20Website-green?logo=googlechrome&logoColor=white)](https://www.pivoteatech.com/)
 
 # Hands on Projects:
 
@@ -70,7 +75,7 @@ I help people pivot into Tech. Free tools in Spanish, built for the LATAM market
 
 # Connect with me:
 
-[![Portfolio](https://img.shields.io/badge/-Portfolio-datexland.com-blue)](https://datexland.com/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-datexland.com-blue?logo=googlechrome&logoColor=white)](https://datexland.com/)
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-3b5998)](https://www.linkedin.com/in/alexanderbolano)
 [![X](https://img.shields.io/badge/-X-000000)](https://x.com/datexland)
 [![AWS Builder Center](https://img.shields.io/badge/-AWS%20Builder%20Center-orange)](https://builder.aws.com/community/@datexland)
@@ -79,6 +84,7 @@ I help people pivot into Tech. Free tools in Spanish, built for the LATAM market
 
 # Contributions:
 
+* [![AWS Builder Center](https://img.shields.io/badge/AWS-Builder%20Center%20Articles-orange?logo=amazonaws&logoColor=white)](https://builder.aws.com/community/@datexland?tab=articles)
 * [![Udemy](https://img.shields.io/badge/Udemy-Course-purple)](https://bit.ly/41cZfHD)
 * [![Medium](https://img.shields.io/badge/Medium-Blog-black)](https://datexland.medium.com/)
 * [![AWS-Community Builder](https://img.shields.io/badge/AWS-Community%20Builder-orange)](https://aws.amazon.com/es/developer/community/community-builders/community-builders-directory/?cb-cards.sort-by=item.additionalFields.cbName&cb-cards.sort-order=asc&awsf.builder-category=cb-type%23data&awsf.location=location%23latam&awsf.year=year%232022)
@@ -94,7 +100,6 @@ I help people pivot into Tech. Free tools in Spanish, built for the LATAM market
 ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white)
 ![Docker](https://img.shields.io/badge/-Docker-2496ED?logo=docker&logoColor=white)
 ![Snowflake](https://img.shields.io/badge/-Snowflake-29B5E8?logo=snowflake&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/-TensorFlow-FF6F00?logo=tensorflow&logoColor=white)
 ![Google Cloud](https://img.shields.io/badge/-Google%20Cloud-4285F4?logo=googlecloud&logoColor=white)
 ![AWS](https://img.shields.io/badge/-AWS-232F3E?logo=amazonaws&logoColor=white)
 ![Apache Spark](https://img.shields.io/badge/-Apache%20Spark-E25A1C?logo=apachespark&logoColor=white)
